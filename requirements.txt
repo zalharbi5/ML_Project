@@ -1,0 +1,7 @@
+# CS435 Smart Room Occupancy Estimation - Fahad Mohammed Al-Rashed (442106640), Zyad Musa Al-Harbi (441109233), Yunus Ali Alrebdi (441109140)
+# Libraries for the Streamlit app (app.py). Streamlit Cloud installs this file.
+streamlit==1.52.2
+pandas==2.3.3
+numpy==2.2.6
+scikit-learn==1.7.2
+joblib==1.5.3
